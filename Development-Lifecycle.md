@@ -25,6 +25,10 @@ Bij het bouwen ben ik mobile first begonnen en helemaal vanaf 0. Ik heb kleine d
 
 ```js
  
+// NAME MINI//
+
+const txt1 = document.getElementById('tbuser');
+const btn1 = document.getElementById ('btn1');
 const out1 = document.getElementById ('output1');
 const out2 = document.getElementById ('output2');
 const out3 = document.getElementById ('output3');
@@ -36,6 +40,8 @@ function fun1 () {
   out3.innerHTML = "Heeft " + txt1.value + " ooit een acute allergische reactie gehad na het eten?  ";
   out4.innerHTML = "Heeft " + txt1.value + " Eczeem?";
 }
+
+btn1.addEventListener ('click', fun1);
 ``` 
 
 
