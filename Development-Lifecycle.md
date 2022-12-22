@@ -1,0 +1,46 @@
+
+<h3>Analyseren</h3>
+Tijdens de sprint review met de opdrachtgever heb ik fijne feedback mogen ontvangen over de gemaakte pagina's en de test. Ik heb besloten om helemaal opnieuw en 'mobile first' te beginnen zodat ik de website makkelijker responsive kan maken. Deze sprint draait om het ontwerpen van een interactieve website of component. Ik was al bezig met het ontwerpen van een test voor Vini Mini en ben daarmee doorgegaan.  
+ 
+
+<h3>Ontwerpen</h3>
+Ik ben begonnen met een duidelijke wireflow met alle schermen van de test. Hierdoor werd het steeds meer duidelijk hoe ik de test voor mij zag. Omdat de basis al stond heb ik niet heel veel meer hoeven schetsen. 
+<br>
+<br>
+
+![schermen](https://user-images.githubusercontent.com/112857444/206493831-b3596753-f92d-4135-8108-71c796c48b2e.png)
+
+<br>
+
+<img width="1508" alt="Schermafbeelding 2022-12-08 om 13 33 37" src="https://user-images.githubusercontent.com/112857444/206493835-e5d5962c-820f-43b8-ae08-96922dc22a98.png">
+
+
+<br>
+<br>
+
+<h3>Bouwen</h3>
+Bij het bouwen ben ik mobile first begonnen en helemaal vanaf 0. Ik heb kleine dingen aan het ontwerp aangepast. Op de eerste pagina heb ik een mogelijkheid gegeven om door te gaan zonder de test te voldoen en kan je het delen van persoonsgegevens accepteren. Daarnaast heb ik feedback verwerkt van de opdrachtgever: in plaats van het woord 'Mini' komt er nu de naam van het kindje te staan wat bij de eerste vraag wordt ingevuld. Ook heb je bij de laatste pagina van de test de mogelijkheid om een account aan te maken, maar dit is nu niet meer verplicht.
+<br>
+<br>
+
+```js
+ 
+const out1 = document.getElementById ('output1');
+const out2 = document.getElementById ('output2');
+const out3 = document.getElementById ('output3');
+const out4 = document.getElementById ('output4');
+
+function fun1 () {
+  out1.innerHTML = "Wat is de geboortedatum van " + txt1.value + "?";
+  out2.innerHTML = "Is " + txt1.value + " je eerste kindje?";
+  out3.innerHTML = "Heeft " + txt1.value + " ooit een acute allergische reactie gehad na het eten?  ";
+  out4.innerHTML = "Heeft " + txt1.value + " Eczeem?";
+}
+``` 
+
+
+<h3>Integreren</h3>
+De site staat online op Github en kan worden bekeken. 
+
+<h3>Testen</h3>
+Usertest: 
