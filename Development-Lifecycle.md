@@ -49,7 +49,7 @@ btn1.addEventListener ('click', fun1);
 De site staat online op Github en kan worden bekeken.  
 
 <h3>Testen</h3><br>
-<strong>Usertest:</strong>
+<strong>Usertest:</strong><br>
 
 Taken:<br>
 1. Ga naar de test en doorloop deze. 
@@ -64,5 +64,6 @@ Scenario's:<br>
 Omdat de test nog niet verder gaat dan deze interactiviteit zijn de taken en scenario's beperkt, maar deze 3 scenario's hebben mij goed inzicht gegeven in hoe een gebruiker de test ervaart. 
 
 Uitkomst: <br>
+<br>
 De test was makkelijk te vinden en het doorlopen verliep op zich soepel. Er waren 2 dingen waar ik door de user test ben achtergekomen. Bij de laatste pagina was geen terugknop meer om de vragen te controleren, wil je terug moest je de hele test opnieuw doorlopen. Dit is natuurlijk erg vervelend. Dit moet zeker aangepast worden. Ook ben ik erachter gekomen dat mijn aangepaste element (dat de naam mee verandert en terugkomt in de volgende vraag) alleen werkt bij het klikken op de "volgende vraag" knop en niet bij het klikken op enter. Hier was ik zelf niet achter gekomen als ik geen user test had gedaan. 
   
