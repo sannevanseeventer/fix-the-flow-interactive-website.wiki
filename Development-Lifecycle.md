@@ -48,8 +48,8 @@ btn1.addEventListener ('click', fun1);
 <h3>Integreren</h3>
 De site staat online op Github en kan worden bekeken.  
 
-<h3>Testen</h3>
-Usertest:
+<h3>Testen</h3><br>
+<strong>Usertest:</strong>
 
 Taken:<br>
 1. Ga naar de test en doorloop deze. 
