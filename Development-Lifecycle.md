@@ -49,8 +49,9 @@ btn1.addEventListener ('click', fun1);
 De site staat online op Github en kan worden bekeken.  
 
 <h3>Testen</h3>
-<h4>Usertest:</h4><br>
-<br>
+
+<h4>Usertest</h4><br>
+
 <strong>Taken:</strong><br>
 1. Ga naar de test en doorloop deze. 
 2. Accepteer de privacy verstrekking.
