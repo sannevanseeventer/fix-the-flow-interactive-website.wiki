@@ -1,14 +1,14 @@
 
 <h3>Analyseren</h3>
-Tijdens de sprint review met de opdrachtgever heb ik fijne feedback mogen ontvangen over de gemaakte pagina's en de test. Ik heb besloten om helemaal opnieuw en 'mobile first' te beginnen zodat ik de website makkelijker responsive kan maken. Deze sprint draait om het ontwerpen van een interactieve website of component. Ik was al bezig met het ontwerpen van een test voor Vini Mini en ben daarmee doorgegaan.  
+Tijdens de sprint review met de opdrachtgever heb ik fijne feedback mogen ontvangen over de gemaakte pagina's en de test. Deze sprint draait om het ontwerpen van een interactieve website of component. Ik was al bezig met het ontwerpen van een test voor Vini Mini en ben daarmee doorgegaan.  
  
 
 <h3>Ontwerpen</h3>
-Ik ben begonnen met een duidelijke wireflow met alle schermen van de test. Hierdoor werd het steeds meer duidelijk hoe ik de test voor mij zag. Omdat de basis al stond heb ik niet heel veel meer hoeven schetsen. 
+Ik ben begonnen met een duidelijke wireflow met alle schermen van de test. Hierdoor werd het steeds meer duidelijk hoe ik de test voor mij zag. Omdat de basis al stond heb ik niet heel veel schetsen meer gemaakt op de wireflow na. 
 <br>
 <br>
 
-![schermen](https://user-images.githubusercontent.com/112857444/206493831-b3596753-f92d-4135-8108-71c796c48b2e.png)
+![schermen2](https://user-images.githubusercontent.com/112857444/209220897-15415886-1179-40d6-9699-d7a47aaa1b37.png)
 
 <br>
 
@@ -46,7 +46,23 @@ btn1.addEventListener ('click', fun1);
 
 
 <h3>Integreren</h3>
-De site staat online op Github en kan worden bekeken. 
+De site staat online op Github en kan worden bekeken.  
 
 <h3>Testen</h3>
-Usertest: 
+Usertest:
+
+Taken:<br>
+1. Ga naar de test en doorloop deze. 
+2. Accepteer de privacy verstrekking.
+3. Maak een account aan.
+
+Scenario's:<br>
+1. Je hebt een dochter die waarschijnlijk allergisch is voor pinda en bent geïnteresseerd in Vini Mini. Je wilt informatie krijgen over welk product het best past bij jouw dochter en vult daarom de test in. 
+2. Je vindt het goed dat je persoonlijke gegevens worden gedeeld om zo beter geholpen te kunnen worden.
+3. Je wilt graag na het invullen van de test een overzichtelijke omgeving waarin alle informatie duidelijk beschreven staat en makkelijk terug te vinden is. Je maakt een account aan. 
+
+Omdat de test nog niet verder gaat dan deze interactiviteit zijn de taken en scenario's beperkt, maar deze 3 scenario's hebben mij goed inzicht gegeven in hoe een gebruiker de test ervaart. 
+
+Uitkomst: <br>
+De test was makkelijk te vinden en het doorlopen verliep op zich soepel. Er waren 2 dingen waar ik door de user test ben achtergekomen. Bij de laatste pagina was geen terugknop meer om de vragen te controleren, wil je terug moest je de hele test opnieuw doorlopen. Dit is natuurlijk erg vervelend. Dit moet zeker aangepast worden. Ook ben ik erachter gekomen dat mijn aangepaste element (dat de naam mee verandert en terugkomt in de volgende vraag) alleen werkt bij het klikken op de "volgende vraag" knop en niet bij het klikken op enter. Hier was ik zelf niet achter gekomen als ik geen user test had gedaan. 
+  
